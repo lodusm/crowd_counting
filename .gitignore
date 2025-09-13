@@ -1,0 +1,9 @@
+__pycache__/
+.LWCCenv/
+.YOLOenv/
+.CSRenv/
+.env/
+Datasets/*
+model_repos/*
+.contextawareenv/
+output/
