@@ -1,9 +1,11 @@
 __pycache__/
 .LWCCenv/
 .YOLOenv/
-.CSRenv/
+.MCNNenv/
 .env/
 Datasets/*
+!Datasets/links.txt
 model_repos/*
+!model_repos/links.txt
 .contextawareenv/
 output/

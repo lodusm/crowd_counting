@@ -1,0 +1,10 @@
+modele:
+https://github.com/zaki1003/YOLO-CROWD
+https://github.com/svishwa/crowdcount-mcnn
+
+wagi:
+mcnn:
+https://www.dropbox.com/scl/fi/j3vse7ohehhu14fvd2ntd/mcnn_shtechA_660.h5?rlkey=d1r5rqljny1vte2oapgza800c&e=1&dl=0
+https://www.dropbox.com/scl/fi/a26ma9zxua4npwnx31mg4/mcnn_shtechB_110.h5?rlkey=qob2yxuqqhzj36enxiqs0px46&e=1&dl=0
+yolo:
+https://drive.google.com/file/d/1xxXVCzseuzmHv7NoMQ03RVU_tDisWXjM/view

@@ -1,0 +1,8 @@
+https://www.kaggle.com/datasets/tthien/shanghaitech-with-people-density-map
+https://www.kaggle.com/datasets/faihajalamtopu/ucf-qnrf
+https://www.kaggle.com/datasets/faihajalamtopu/jhu-crowd
+https://www.kaggle.com/datasets/tthien/ucfcc50
+https://www.kaggle.com/datasets/chaozhuang/mall-dataset
+https://www.kaggle.com/datasets/aryashah2k/ucsd-pedestrian-database
+http://visal.cs.cityu.edu.hk/downloads/ucsdpeds-gt
+https://github.com/gkw0010/GTAV_Head-dataset
